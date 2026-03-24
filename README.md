@@ -30,3 +30,4 @@ Hoy en día es común depender de herramientas como LangChain, LlamaIndex o las 
 2. Descarga el modelo ligero de Meta:
    ```bash
    ollama pull llama3.2:1b
+3. Ejecuta el comando: Python agent.py para iniciar el proyecto
